@@ -1,0 +1,30 @@
+{
+  "application": "我的文件查看器",
+  "version": "1.0.0",
+  "features": {
+    "csv": { "supported": true, "parser": "papaparse" },
+    "json": { "supported": true, "viewer": "react-json-view" },
+    "xml": { "supported": true, "parser": "fast-xml-parser" },
+    "excel": { "supported": true, "parser": "xlsx" }
+  },
+  "users": [
+    { "id": 1, "name": "管理员", "roles": ["admin", "editor"] },
+    { "id": 2, "name": "访客", "roles": ["viewer"] },
+    { "id": 3, "name": "编辑者", "roles": ["editor"] }
+  ],
+  "settings": {
+    "theme": "light",
+    "language": "zh-CN",
+    "pageSize": 50,
+    "notifications": {
+      "email": true,
+      "sms": false,
+      "push": true
+    }
+  },
+  "stats": {
+    "totalFiles": 1280,
+    "totalUsers": 3,
+    "uptime": "72h 34m 12s"
+  }
+}

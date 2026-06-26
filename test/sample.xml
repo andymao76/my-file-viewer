@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bookstore>
+  <book category="编程">
+    <title lang="zh">深入理解计算机系统</title>
+    <author>Randal E. Bryant</author>
+    <year>2020</year>
+    <price currency="CNY">139.00</price>
+    <stock>120</stock>
+  </book>
+  <book category="网络">
+    <title lang="zh">TCP/IP详解</title>
+    <author>Kevin Fall</author>
+    <year>2019</year>
+    <price currency="CNY">99.00</price>
+    <stock>85</stock>
+  </book>
+  <book category="数据库">
+    <title lang="zh">高性能MySQL</title>
+    <author>Baron Schwartz</author>
+    <year>2021</year>
+    <price currency="CNY">128.00</price>
+    <stock>200</stock>
+  </book>
+  <book category="AI">
+    <title lang="zh">深度学习</title>
+    <author>Ian Goodfellow</author>
+    <year>2017</year>
+    <price currency="CNY">168.00</price>
+    <stock>45</stock>
+  </book>
+</bookstore>
